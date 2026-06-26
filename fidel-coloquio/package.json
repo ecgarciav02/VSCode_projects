@@ -1,0 +1,18 @@
+{
+  "name": "fidel-coloquio-2026",
+  "version": "1.0.0",
+  "description": "Plataforma de registro - I Coloquio Internacional: Fidel legado y visión",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev",
+    "build": "echo 'Static site - no build step'",
+    "lint": "echo 'No linter configured'",
+    "format": "prettier --write ."
+  },
+  "devDependencies": {
+    "prettier": "^3.2.5"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
